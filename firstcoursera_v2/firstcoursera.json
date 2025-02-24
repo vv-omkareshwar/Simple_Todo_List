@@ -1,0 +1,11 @@
+{
+  "app_name": "FirstCoursera",
+  "version": "1.0.0",
+  "author": "Coursera Student",
+  "description": "A simple Python application for learning purposes",
+  "settings": {
+    "default_greeting": "Welcome to FirstCoursera!",
+    "use_color_output": true,
+    "debug_mode": false
+  }
+}
