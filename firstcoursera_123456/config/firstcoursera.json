@@ -1,0 +1,14 @@
+{
+  "greeting": {
+    "message": "Hello, this is the first time!",
+    "language": "en"
+  },
+  "app": {
+    "name": "FirstCoursera",
+    "version": "1.0.0"
+  },
+  "logging": {
+    "level": "INFO",
+    "file": "app.log"
+  }
+}
