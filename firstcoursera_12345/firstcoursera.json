@@ -1,0 +1,54 @@
+{
+  "app_name": "FirstCoursera",
+  "version": "1.0.0",
+  "debug": false,
+  "log_level": "INFO",
+  "comment": "This is the main configuration file for the FirstCoursera application",
+  
+  "database": {
+    "host": "localhost",
+    "port": 5432,
+    "name": "firstcoursera_db",
+    "user": "DB_USER_ENV_VAR",
+    "password": "DB_PASSWORD_ENV_VAR",
+    "comment": "Database credentials should be set using environment variables"
+  },
+  
+  "api": {
+    "base_url": "https://api.example.com/v1",
+    "timeout": 30,
+    "key": "API_KEY_ENV_VAR",
+    "comment": "API key should be set using an environment variable"
+  },
+  
+  "course_settings": {
+    "max_students": 100,
+    "course_duration_weeks": 12,
+    "allowed_extensions": [".pdf", ".doc", ".docx"],
+    "submission_deadline_days": 7,
+    "grading_scale": {
+      "A": 90,
+      "B": 80,
+      "C": 70,
+      "D": 60,
+      "F": 0
+    },
+    "comment": "Adjust these settings based on specific course requirements"
+  },
+  
+  "paths": {
+    "data_dir": "/app/data",
+    "output_dir": "/app/output",
+    "submission_dir": "/app/submissions",
+    "comment": "Ensure these directories exist and have appropriate permissions"
+  },
+  
+  "email_notifications": {
+    "enabled": true,
+    "smtp_server": "smtp.example.com",
+    "smtp_port": 587,
+    "sender_email": "noreply@firstcoursera.com",
+    "admin_email": "admin@firstcoursera.com",
+    "comment": "Configure email settings for notifications"
+  }
+}
